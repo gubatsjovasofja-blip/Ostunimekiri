@@ -15,5 +15,12 @@ namespace Ostunimekiri
             StockWindow stockWindow = new StockWindow();
             stockWindow.ShowDialog();
         }
+
+        // Ostunimekirja akna avamine
+        private void OpenShopping_Click(object sender, RoutedEventArgs e)
+        {
+            ShoppingWindow shoppingWindow = new ShoppingWindow();
+            shoppingWindow.ShowDialog();
+        }
     }
 }

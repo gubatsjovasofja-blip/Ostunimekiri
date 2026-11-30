@@ -28,7 +28,8 @@
                 Width="240" Height="40"
                 Background="#DCE8D9"
                 Foreground="#344D38"
-                Margin="5"/>
+                Margin="5"
+                Click="OpenShopping_Click"/>
 
         <TextBlock Text="Sofja Gubatšjova ja Azhar Ryskhan"
                    FontSize="12"
